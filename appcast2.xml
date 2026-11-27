@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>DuckDuckGo</title>
+        <item>
+            <title>1.218.0</title>
+            <pubDate>Fri, 27 Nov 2026 13:43:46 +0100</pubDate>
+            <sparkle:channel>internal-channel</sparkle:channel>
+            <sparkle:version>889</sparkle:version>
+            <sparkle:shortVersionString>1.218.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h1> Hello </h1>
+]]></description>
+            <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/a81f9679-e41d-404d-81a6-fd4a461d82f7/testbuilds/77faa64e/duckduckgo-1.218.0.889.dmg" length="175757839" type="application/octet-stream" sparkle:edSignature="Y1+5XfD6LVkBSAIf0tLdsf/iXXDvWVO3x/+qc0iIH84xLsDGs992UutGXCL8FbJc5/kq1Wzo5fNhpidQ94ucBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/ayoy/appcast-test/refs/heads/main/DuckDuckGo889-888.delta" sparkle:deltaFrom="888" length="21028222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YFmiU/FX7Lk9wu2giHymw2+VOtFv35IB9glTbJ6ogzXkzQsxqj92v49kPG4wcDDHBmJoDmEWaDZsierp+bHIAA=="/>
+                <enclosure url="https://raw.githubusercontent.com/ayoy/appcast-test/refs/heads/main/DuckDuckGo889-887.delta" sparkle:deltaFrom="887" length="21055490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OnXgorH5v8juDbkwnS84Hc3Czz2cAq7QMz7nrvEnypamxuBJCQ+8Px9N8x0ZdJtUkuyDOVf+5xP4tggSVlAZDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.218.0</title>
+            <pubDate>Thu, 26 Nov 2026 12:09:49 +0000</pubDate>
+            <sparkle:channel>internal-channel</sparkle:channel>
+            <sparkle:version>888</sparkle:version>
+            <sparkle:shortVersionString>1.218.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3 style="font-size:14px">What's new</h3>
+<ul>
+<li>DuckDuckGo now supports several popular password manager extensions. You can install them from Settings &gt; Password Manager Extensions. Extensions are currently in beta, and we plan to add support for more in the future.</li>
+</ul>]]></description>
+            <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.218.0.888.dmg" length="172189867" type="application/octet-stream" sparkle:edSignature="wMPZ/I3ujG6QqxIHPrv4L0Z7DlbyGxiFhp2595zeLwaQHeeHvlY5q2psJhagLwNbslnKg6fNgQMAYM3HFSxJBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo888-887.delta" sparkle:deltaFrom="887" length="5120070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AauILEJEQM8K5paB3BkWXPQQ6KRb+uJe65YzwJskFdAcc+T16eFAQwmA40pXofYSbv8ECTqSN/S5vtcnIXPMBw=="/>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo888-886.delta" sparkle:deltaFrom="886" length="5178190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gp6OOoZaP26bhpjnVG99FkM5pNiy33pXPTZDyKKXy9syJx84oc1UEjDv8Q2mfeAJdYBmNKM5I7UB20PCw/QxAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.217.0</title>
+            <pubDate>Mon, 23 Nov 2026 15:07:15 +0000</pubDate>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>880</sparkle:version>
+            <sparkle:shortVersionString>1.217.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3 style="font-size:14px">What's new</h3>
+<ul>
+<li>This update includes various improvements and fixes some bugs.</li>
+</ul>]]></description>
+            <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.217.0.880.dmg" length="171364806" type="application/octet-stream" sparkle:edSignature="Z8UpWBYWnJUGHaz7WpP6nkYbH2sw8ErhY0lJQX0cmIuObr+4MM9wUrhOAPfZKC327D9bDgAb/0ZwMbZjv72oCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo880-874.delta" sparkle:deltaFrom="874" length="18209846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+cb+Z3mSI7AEY4Pe7jFdinSKCnVjPe+JiT2coAXoT29i0biX6KTAIL5rc/T6MnAbNYGNecxSwJS8SHx5g8plAA=="/>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo880-736.delta" sparkle:deltaFrom="736" length="64684954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DUV/K4bj5NRwz+9fKx4v9bDZ0vbRG13Wxj7GCShlM7Aj8vVwrQQEKfDYENjmwhWm4czYwb2ppzNdUjyAcWPxDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.216.0</title>
+            <pubDate>Mon, 16 Nov 2026 10:17:56 +0000</pubDate>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>874</sparkle:version>
+            <sparkle:shortVersionString>1.216.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3 style="font-size:14px">What's new</h3>
+<ul>
+<li>The Privacy Dashboard shield in the address bar should no longer overlap longer URLs.</li>
+<li>This update also includes other bug fixes and various improvements.</li>
+</ul>]]></description>
+            <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.216.0.874.dmg" length="169042875" type="application/octet-stream" sparkle:edSignature="jCBhvTURmrwTI/D3oBDxIYpbeXNh9ldrjYNiZuYf8TNsnteTxS3/AWfkpCYGt1jQwWIAEM2bHbSYSAY0PsOWBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo874-873.delta" sparkle:deltaFrom="873" length="19424842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YwZNwQcJ7MUqrHXQLrhGbrUZnbBAYbQRdpCuQqizShe7tuSwPVnO4OtuWUG3DAZ/BsYG4AxPj31JMd3lckzZCQ=="/>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo874-736.delta" sparkle:deltaFrom="736" length="62272834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wss1NxKH59Xt41EhvF91zGOuINhtBNojJVlSDiNzEMbjXGKjKV4+8wuYqwya6g4Xevkgpdud61N+oVm2nzfnCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.193.1</title>
+            <pubDate>Thu, 11 Jun 2026 12:48:32 +0000</pubDate>
+            <sparkle:version>736</sparkle:version>
+            <sparkle:shortVersionString>1.193.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.4</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3 style="font-size:14px">What's new</h3>
+<ul>
+<li>Bug fixes and performance improvements.</li>
+</ul>]]></description>
+            <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.193.1.736.dmg" length="178163092" type="application/octet-stream" sparkle:edSignature="ptbVE9L/bKSfIAok5hh0wefkElUlse45qwD6+hC2ZouDd5UowEhf/ThddJoPfzCOWIqRVVvSiJpm2ohjXDexDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo736-728.delta" sparkle:deltaFrom="728" length="3522410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RR9lfCRflq7YLnv/q8OTVafMS7KYHSmZOgedisw+m0i25Yw+hCxN9UdglOorpdxFSVAO61dqO2oIXz7q3Ty9BA=="/>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo736-727.delta" sparkle:deltaFrom="727" length="5698130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Vd7DDiUNf+E0xCDZb82iflqIb0BenBmyVlTHjDhMvugB7z+2ePe9cC83l2DgUkp01WNRfCCCZHaLcZb/lcWfBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.193.0</title>
+            <pubDate>Mon, 08 Jun 2026 05:53:25 +0000</pubDate>
+            <sparkle:phasedRolloutInterval>43200</sparkle:phasedRolloutInterval>
+            <sparkle:version>728</sparkle:version>
+            <sparkle:shortVersionString>1.193.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.4</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3 style="font-size:14px">What's new</h3>
+<ul>
+<li>Updated the browser's appearance for macOS 26, including new menu icons, an updated app icon, and other visual refinements.</li>
+<li>Bug fixes and improvements</li>
+</ul>]]></description>
+            <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.193.0.728.dmg" length="178135886" type="application/octet-stream" sparkle:edSignature="ObiCxCYOb3dOU5+U8YDugSbcjj87qLhHAjAt0W/OUlTbXtDAyBMBLsrCmKeAlPna93r8M0PizV6LtYPzZVs2Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo728-727.delta" sparkle:deltaFrom="727" length="5068578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="byYkL8Q6swCy4Xeac4WHlqRE/B/DNmYT17Uv209Jb6Hd3OLwGMU2MFoSe5jV7BB7rHvGPedsH7T9TEn281RGCg=="/>
+                <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/DuckDuckGo728-725.delta" sparkle:deltaFrom="725" length="17301506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860560" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QA51kjw6PViSa5mVcD82oDDBpp5uGTLTOgq93dMnmAtErBhf9NKEI7IVRLdPVjGcDi8RKM8Rgl+oogpXpvRlCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.193.0</title>
+            <pubDate>Tue, 02 Jun 2026 06:49:48 +0000</pubDate>
+            <sparkle:channel>internal-channel</sparkle:channel>
+            <sparkle:version>727</sparkle:version>
+            <sparkle:shortVersionString>1.193.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.4</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3 style="font-size:14px">What's new</h3>
+<ul>
+<li>Bug fixes and improvements.</li>
+</ul>]]></description>
+            <enclosure url="https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.193.0.727.dmg" length="178145518" type="application/octet-stream" sparkle:edSignature="6n8RU8EM3NQIt2CyL/5R7d2m31LCsN806rnLlPSu5PWQ6/bjTupUT7g3gmhW41PeXcBn+c/3o4ewvMIwcSIVCA=="/>
+        </item>
+    </channel>
+</rss>
